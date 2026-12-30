@@ -9,7 +9,7 @@ permalink: /support/
 
 「名刺道」に関するお問い合わせ、不具合、権利侵害または通報への対応依頼は、以下へご連絡ください。
 
-- メール: [ebi.apps.support@gmail.com](mailto:ebi.apps.support@gmail.com)
+- メール: [ebi.apps.support@gmail.com](mailto:ebi.apps.support@gmail.com?subject=%E3%80%90%E5%90%8D%E5%88%BA%E9%81%93%E3%80%91)
 
 購入または復元についてお問い合わせの際は、アプリの「設定」→
 「サポートID」からIDをコピーし、本文へ添えてください。サポートIDは
